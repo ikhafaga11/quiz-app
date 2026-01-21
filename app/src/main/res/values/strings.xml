@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">"My App"</string>
+    <string name="question_1">What is the first book of the bible?</string>
+    <string-array name="question_1_answers_array">
+        <item>Exodus</item>
+        <item>Genesis</item>
+        <item>Leviticus</item>
+    </string-array>
+    <string name="question_2">How many days did God take to create the world?</string>
+    <string-array name="question_2_answers_array">
+        <item>7 days</item>
+        <item>3 days</item>
+        <item>0 days</item>
+    </string-array>
+    <string name="input_answer_label">Enter Answer</string>
+    <string name="confirm_btn">Confirm</string>
+    <string name="next_question_btn">Next Question</string>
+    <string name="correct_answer">Correct! 🙌</string>
+    <string name="wrong_answer">Not quite 😩</string>
+
+</resources>
